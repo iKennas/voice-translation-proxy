@@ -1,0 +1,11 @@
+services:
+  proxy:
+    build: .
+    ports:
+      - "8100:8100"
+    environment:
+      - SAMPLE_RATE=16000
+      - CHUNK_MS=500
+      # - TRANSLATION_API_URL=https://your-stt-provider.example
+    volumes:
+      - ./app:/app/app
